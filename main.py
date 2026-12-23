@@ -6,7 +6,7 @@ Python 3.13 stdlib only; deterministic.
 """
 import os
 
-LINE = "Crawling. Netflix delivered a one-page flipbook."
+LINE = "Plodding. One forklift hauls my download on a pallet."
 
 
 def main() -> None:
