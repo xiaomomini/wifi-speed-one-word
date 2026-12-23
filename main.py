@@ -6,7 +6,7 @@ Python 3.13 stdlib only; deterministic.
 """
 import os
 
-LINE = "TODO: one word, then a punchy note."
+LINE = "Trickle. My video call arrived eyebrow first."
 
 
 def main() -> None:
